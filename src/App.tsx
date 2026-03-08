@@ -468,7 +468,7 @@ export default function App() {
           .from('products')
           .select('current_stock')
           .eq('id', item.product.id)
-          .single();
+          .maybeSingle();
         
         if (fetchError) throw fetchError;
         
